@@ -1,2 +1,1 @@
-<<<<<<< HEAD
-Estado del motor: OPERATIVO
+Estado del motor / Motor status: OPERATIVO
