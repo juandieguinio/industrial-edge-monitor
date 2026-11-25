@@ -10,3 +10,10 @@ build/
 
 # Linux
 *.log
+
+# Temporary files
+*_backup.py
+*.bak
+
+# Local test files
+prueba.sh
