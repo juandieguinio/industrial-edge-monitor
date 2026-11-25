@@ -1,1 +1,1 @@
-estado del motor: NORMAL
+Estado del motor: OPERATIVO
